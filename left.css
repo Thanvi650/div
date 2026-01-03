@@ -1,0 +1,53 @@
+body { 
+background-color: rgb(249, 245, 245); 
+padding: 40px; 
+font-family: "Times New Roman", Times, serif; 
+color: rgb(18, 8, 14); 
+font-style: italic; 
+} 
+.season-title { 
+color: rgb(16, 6, 6); 
+text-align: center; 
+font-size: 42px; 
+margin-bottom: 10px; 
+} 
+.subtitle { 
+color: rgb(20, 14, 8); 
+text-align: center; 
+font-size: 18px; 
+margin-bottom: 30px; 
+} 
+.card { 
+background-color:#e75480; 
+padding: 20px; 
+margin-bottom: 25px; 
+border-left: 5px solid rgb(249, 247, 247); 
+} 
+.card h2 { 
+color: rgb(18, 9, 9); 
+margin-bottom: 10px; 
+} 
+.hidden-text { 
+color: rgb(19, 6, 6); 
+margin-top: 10px; 
+} 
+.tags { 
+display: flex; 
+f
+lex-wrap: wrap; 
+gap: 10px; 
+} 
+.tags span { 
+border: 1px solid rgb(19, 9, 9); 
+background-color: rgb(13, 12, 13); 
+color: rgb(8, 4, 4); 
+padding: 6px 12px; 
+font-size: 14px; 
+border-radius: 20px; 
+} 
+.poster { 
+width: 100%; 
+max-width: 400px; 
+display: block; 
+margin: 0 auto 20px; 
+} 
